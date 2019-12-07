@@ -1,4 +1,4 @@
-Directly/indirectly, we all are working or dealing with some kind of bioinformatics data or bioinformatic data analysis. Every time, it is not very easy and straight forward to do things, and we need help sometime. We avoid to learn these skills due to different reasons, most of time. But, a lot of things, you can do just by learning some unix commands and their usages.
+Directly/indirectly, we all are working or dealing with some kind of bioinformatics data or bioinformatic data analysis. Every time, it is not very easy and straight forward to do things, and we need help sometime. We avoid to learn these skills due to different reasons. But, you can do a lot of things by yourself, just by learning some unix commands and their usages.
 
 [[https://github.com/Bioinfo-niab/Daily-needs-of-unix-for-Genomics/blob/master/Daily_needs_for_Unix.png]]
  
