@@ -1,4 +1,4 @@
-Directly/indirectly, we all are working or dealing with some kind of genomics data or bioinformatic data analysis. Every time, it is not very easy and straight forward to do things with these kinds of data, and most of time, you need help. For sure, you will need various software's and programming skills for advance bioinformatics analyses. But, you can do a lot of things by yourself, just by learning some Unix commands and their usages.
+Directly/indirectly, we all are working or dealing with some kind of genomics data or bioinformatic data analysis. Every time, it is not very easy and straight forward to do things with these kinds of data, and most of time, you need help. For sure, you will need various kind of software's and programming skills for advance bioinformatics analyses. But, you can do a lot of things by yourself, just by learning some Unix commands and their usages.
 
 [[https://github.com/Bioinfo-niab/Daily-needs-of-unix-for-genomics/blob/master/Genomics.png]]
 
