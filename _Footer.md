@@ -6,5 +6,7 @@ Directly/indirectly, we all are working or dealing with some kind of genomics da
 [[https://github.com/Bioinfo-niab/Daily-needs-of-unix-for-genomics/blob/master/Genomics.png]]
 <br><br>
 Unix skill is an assets for genomics data analysis. It is very easy, convenient and save lot of time. Most of us thinking that genomics data analysis can not be done without good working knowledge of programming languages such as PERL/PYTHON/R. But it is not necessary to write program all the time for basic bioinformatics and genomics data processing. We can perform various basic tasks with the help of Unix commands and utilities such as big data reading, writing, handling and processing, input formatting for software, and easy text processing of results for the understanding.  Unix is great skill for bio-sciences researchers and scientist and genomics beginners to increase their working efficiency. 
-<br>
+
+On the basis of interaction and observation, I provided some very basic commands and their usages with very common examples.
+
 [Download data for practice](https://github.com/Bioinfo-niab/Daily-needs-of-unix-for-Genomics/blob/master/Data.rar)
